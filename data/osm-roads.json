@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-07-15T15:22:01Z",
+    "timestamp_osm_base": "2026-07-24T11:04:51Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -508,6 +508,7 @@
     3124380777,
     3124380778,
     1940466724,
+    14020718131,
     7441750847,
     7441750851,
     1935675301
@@ -1492,6 +1493,7 @@
     7385331790,
     1704993959,
     7385331785,
+    14020718115,
     1037524730
   ],
   "tags": {
@@ -2017,6 +2019,7 @@
   "nodes": [
     101484813,
     11844473795,
+    14020354616,
     101489339,
     2177596724,
     13682547506,
@@ -4900,7 +4903,7 @@
   "id": 11406499,
   "nodes": [
     101489339,
-    2672764550,
+    14020354623,
     2673303412,
     1994240852,
     2672657206,
@@ -5805,9 +5808,12 @@
     "cycleway:right": "lane",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "left|through|"
@@ -6551,8 +6557,11 @@
   ],
   "tags": {
     "highway": "residential",
+    "lit": "yes",
     "maxspeed": "30",
     "name": "Örs vezér útja",
+    "sidewalk:both": "separate",
+    "smoothness": "intermediate",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -8279,6 +8288,8 @@
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
@@ -8443,10 +8454,14 @@
     235788103
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
+    "lane_markings": "no",
     "lit": "yes",
     "name": "Columbus utca",
     "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
     "surface": "asphalt"
   }
 },
@@ -9494,9 +9509,12 @@
   ],
   "tags": {
     "highway": "residential",
+    "lit": "yes",
     "maxspeed": "30",
     "name": "Kerékgyártó utca",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -11426,6 +11444,7 @@
     6187821678
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "2",
     "maxspeed": "50",
@@ -11434,6 +11453,7 @@
     "parking:both": "no",
     "parking:both:restriction": "no_stopping",
     "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt",
     "turn:lanes": "merge_to_right|through"
@@ -12461,6 +12481,7 @@
     277032526
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lane_markings": "no",
     "lit": "yes",
@@ -16281,6 +16302,7 @@
     280349406
   ],
   "tags": {
+    "foot": "no",
     "highway": "tertiary",
     "lit": "yes",
     "maxspeed": "50",
@@ -19028,6 +19050,7 @@
     2317644322
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lane_markings": "yes",
     "lanes": "2",
@@ -22016,7 +22039,9 @@
     1656818232,
     1019508193,
     1019508185,
+    14032272790,
     282095425,
+    13479604327,
     9844322625,
     13479604351,
     2498422402,
@@ -24779,6 +24804,7 @@
     282096835,
     13481574574,
     282098327,
+    14032272792,
     10959357625,
     11179120852,
     13481574576,
@@ -34715,12 +34741,15 @@
     297458991
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "tertiary",
     "lanes": "2",
     "lcn": "proposed",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Telepes utca",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -34746,7 +34775,9 @@
     "maxspeed": "30",
     "name": "Jávorka Ádám utca",
     "oneway": "yes",
-    "sidewalk": "both",
+    "sidewalk:left": "yes",
+    "sidewalk:left:surface": "asphalt",
+    "sidewalk:right": "separate",
     "smoothness": "intermediate",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -34867,9 +34898,12 @@
   ],
   "tags": {
     "highway": "residential",
+    "lit": "yes",
     "maxspeed": "30",
     "name": "Gyarmat utca",
     "oneway": "no",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "wikidata": "Q76010073",
@@ -34918,9 +34952,12 @@
   ],
   "tags": {
     "highway": "residential",
+    "lit": "yes",
     "maxspeed": "30",
     "name": "Gervay utca",
     "oneway": "no",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -34950,6 +34987,8 @@
     "lit": "yes",
     "maxspeed": "30",
     "name": "Czobor utca",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -34969,6 +35008,7 @@
     "lit": "yes",
     "maxspeed": "30",
     "name": "Szatmár utca",
+    "sidewalk:both": "separate",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -34988,6 +35028,8 @@
     "lit": "yes",
     "maxspeed": "30",
     "name": "Szatmár utca",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -35011,11 +35053,15 @@
     297525851
   ],
   "tags": {
+    "cycleway:right": "no",
+    "foot": "no",
     "highway": "secondary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk": "no",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -35098,11 +35144,15 @@
     2929809904
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "3",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt",
     "turn:lanes": "left|through|through;right"
@@ -39781,6 +39831,7 @@
   "nodes": [
     281495265,
     5126298191,
+    14024693396,
     5126298195,
     281509069,
     281509138,
@@ -39790,6 +39841,7 @@
     13283067118,
     281509598,
     281509849,
+    13283067116,
     3873653598,
     4325413550,
     8267465364,
@@ -40476,6 +40528,7 @@
     12820553956,
     12820553955,
     12820553953,
+    14024693393,
     12820553954,
     322637155,
     12820553952,
@@ -41570,6 +41623,8 @@
     "lit": "yes",
     "maxspeed": "30",
     "name": "Ilosvai Selymes tér",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -46959,15 +47014,20 @@
   "nodes": [
     1037524730,
     1037530596,
+    14020718103,
     1037532545,
     1037542895,
+    14020718104,
     1037599178,
     509580092,
+    14020718108,
     509580123,
     509579934,
+    14020718109,
     509580136,
     509580146,
     509580156,
+    14020718116,
     509580179,
     509580190
   ],
@@ -49721,6 +49781,7 @@
     2328044236,
     3009515573,
     527831145,
+    14020565814,
     527831142
   ],
   "tags": {
@@ -53761,6 +53822,7 @@
   "id": 43000672,
   "nodes": [
     316128120,
+    14032041966,
     8672640519,
     8672603912,
     8672603915,
@@ -58120,13 +58182,19 @@
     13228368062
   ],
   "tags": {
+    "cycleway:left": "shared_lane",
+    "cycleway:left:lane": "pictogram",
+    "cycleway:left:oneway": "-1",
+    "cycleway:right": "no",
     "highway": "residential",
     "lane_markings": "no",
     "lit": "yes",
     "name": "Lőcsei út",
     "oneway": "yes",
     "oneway:bicycle": "no",
-    "sidewalk": "both",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "sidewalk:right:surface": "asphalt",
     "surface": "asphalt"
   }
 },
@@ -58202,9 +58270,12 @@
     "cycleway:right": "lane",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "through|merge_to_left|"
@@ -58228,7 +58299,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt"
   }
@@ -58241,11 +58313,14 @@
     12880971368
   ],
   "tags": {
+    "cycleway:left": "no",
     "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
     "highway": "residential",
     "lane_markings": "no",
     "lit": "yes",
     "name": "Lőcsei út",
+    "sidewalk": "no",
     "surface": "asphalt"
   }
 },
@@ -59201,6 +59276,8 @@
   ],
   "tags": {
     "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "2",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
@@ -59262,6 +59339,7 @@
     651538632
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "2",
     "lit": "yes",
@@ -59291,8 +59369,10 @@
     12481459841
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
@@ -59315,10 +59395,14 @@
     651538636
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lane_markings": "no",
+    "lit": "yes",
     "maxspeed": "50",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -59335,11 +59419,14 @@
     293934410
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "oneway": "yes",
     "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -59357,8 +59444,10 @@
     651538604
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "oneway": "yes",
     "sidewalk:left": "no",
@@ -59404,12 +59493,14 @@
     651538668
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
     "lit": "yes",
     "maxspeed": "50",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "good",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
@@ -59425,12 +59516,14 @@
     2929809918
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
     "lit": "yes",
     "maxspeed": "50",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "surface": "asphalt"
   }
 },
@@ -59969,6 +60062,7 @@
     6982105277,
     6349988940,
     6982105279,
+    14032041961,
     287348282
   ],
   "tags": {
@@ -62824,7 +62918,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt"
   }
@@ -62896,7 +62991,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "sharp_left;left|through;right|"
@@ -62919,7 +63015,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "merge_to_right|through|"
@@ -62944,7 +63041,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "through|right|",
@@ -67166,6 +67264,7 @@
     "lane_markings": "no",
     "lit": "yes",
     "name": "Kassai utca",
+    "sidewalk": "no",
     "surface": "asphalt"
   }
 },
@@ -68154,6 +68253,8 @@
     1038491484,
     4686775148,
     1411943244,
+    14020836992,
+    14020836994,
     26883878
   ],
   "tags": {
@@ -68178,9 +68279,9 @@
   "type": "way",
   "id": 89594287,
   "nodes": [
-    1038491485,
-    7385089708,
-    1038491486
+    14045516048,
+    14045516049,
+    14045516050
   ],
   "tags": {
     "highway": "residential",
@@ -69856,6 +69957,7 @@
     1102552107,
     288992271,
     1102551570,
+    14023074566,
     1386007951,
     3830209586
   ],
@@ -73244,6 +73346,7 @@
     "maxspeed": "50",
     "name": "Béke utca",
     "oneway": "yes",
+    "sidewalk": "right",
     "surface": "asphalt"
   }
 },
@@ -73403,10 +73506,15 @@
   ],
   "tags": {
     "access:lanes:forward": "no|yes",
+    "cycleway:both": "no",
     "highway": "tertiary",
     "lanes": "4",
+    "lit": "yes",
     "name": "Erzsébet királyné útja",
     "psv:lanes:forward": "designated|yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "sidewalk:right:surface": "asphalt",
     "surface": "asphalt",
     "trolley_wire": "no"
   }
@@ -73425,6 +73533,7 @@
     "lanes": "3",
     "lanes:backward": "1",
     "lanes:forward": "2",
+    "lit": "yes",
     "name": "Erzsébet királyné útja",
     "psv:lanes:forward": "designated|yes",
     "sidewalk": "separate",
@@ -77867,8 +77976,11 @@
     "maxspeed": "30",
     "name": "Stubnyai utca",
     "oneway": "yes",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source": "Bing",
     "source:maxspeed": "HU:zone:30",
+    "surface": "asphalt",
     "zone:maxspeed": "HU:30"
   }
 },
@@ -79875,8 +79987,7 @@
   ],
   "tags": {
     "bicycle:forward": "use_sidepath",
-    "cycleway:left": "lane",
-    "cycleway:right": "no",
+    "cycleway:both": "no",
     "highway": "secondary",
     "lanes": "2",
     "lit": "yes",
@@ -81712,10 +81823,16 @@
     10111600557
   ],
   "tags": {
+    "cycleway:left": "lane",
+    "cycleway:left:lane": "exclusive",
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed:type": "HU:urban",
     "name": "Erzsébet királyné útja",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "surface": "asphalt",
     "trolley_wire": "no"
   }
@@ -81758,9 +81875,12 @@
     "layer": "1",
     "lit": "yes",
     "maxspeed": "50",
+    "maxweight:signed": "no",
     "name": "Csömöri út",
     "oneway": "yes",
     "psv:lanes": "designated|yes|",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt",
@@ -81885,12 +82005,18 @@
   ],
   "tags": {
     "bridge": "yes",
+    "cycleway:right": "no",
     "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "1",
     "layer": "1",
     "lit": "yes",
     "maxspeed": "50",
+    "maxweight:signed": "no",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -81904,13 +82030,18 @@
   ],
   "tags": {
     "bridge": "yes",
+    "cycleway:right": "no",
     "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "1",
     "layer": "1",
     "lit": "yes",
     "maxspeed": "50",
     "maxweight:signed": "no",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -81929,6 +82060,7 @@
     "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
+    "sidewalk": "both",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -81993,11 +82125,15 @@
     1387278508
   ],
   "tags": {
+    "cycleway:right": "separate",
     "highway": "tertiary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed:type": "HU:urban",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "surface": "asphalt",
     "trolley_wire": "no"
   }
@@ -82013,6 +82149,7 @@
     235811315
   ],
   "tags": {
+    "cycleway:right": "separate",
     "highway": "tertiary",
     "lanes": "1",
     "name": "Erzsébet királyné útja",
@@ -82069,11 +82206,16 @@
     1388338067
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "1",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -82089,11 +82231,16 @@
     1388338058
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "1",
     "lit": "yes",
     "maxspeed": "30",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "sign",
     "surface": "asphalt"
   }
@@ -82130,11 +82277,16 @@
     146640059
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "1",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -82174,11 +82326,16 @@
     243533635
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "1",
     "lit": "yes",
     "maxspeed": "30",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "sign",
     "surface": "asphalt"
   }
@@ -82195,12 +82352,15 @@
     1388338002
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lane_markings": "no",
     "lit": "yes",
     "maxspeed": "30",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "sign",
     "surface": "asphalt"
   }
@@ -82358,6 +82518,8 @@
     "maxspeed": "50",
     "maxweight:signed": "no",
     "name": "Telepes utca",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "concrete",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -82378,6 +82540,8 @@
     "lit": "yes",
     "maxspeed": "50",
     "name": "Telepes utca",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "concrete",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -82541,11 +82705,16 @@
     1388338059
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "1",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -82559,11 +82728,16 @@
     1388338066
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "1",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -82665,12 +82839,15 @@
     1388337988
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "2",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -82708,9 +82885,12 @@
     "cycleway:right:lane": "exclusive",
     "highway": "tertiary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed:type": "HU:urban",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "surface": "asphalt",
     "trolley_wire": "no"
   }
@@ -82750,11 +82930,16 @@
     1388338026
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "1",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -82767,12 +82952,15 @@
     8375161371
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "1",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -82785,8 +82973,10 @@
     2929809915
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
@@ -88703,7 +88893,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt"
   }
@@ -88726,7 +88917,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt"
   }
@@ -91144,6 +91336,8 @@
     "maxspeed:type": "HU:urban",
     "name": "Ady Endre út",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "surface": "asphalt"
   }
 },
@@ -91182,6 +91376,7 @@
   "tags": {
     "bicycle:lanes": "yes|yes|designated",
     "cycleway:right": "lane",
+    "cycleway:right:lane": "exclusive",
     "highway": "secondary",
     "lanes": "2",
     "lit": "yes",
@@ -91189,6 +91384,8 @@
     "name": "Csömöri út",
     "oneway": "yes",
     "psv:lanes": "designated|yes|",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt",
     "turn:lanes": "through|through;right|"
@@ -91274,13 +91471,15 @@
     1356383500
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "2",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -91318,11 +91517,14 @@
     13228368105
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "tertiary",
     "lanes": "2",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Rákospatak utca",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -91411,6 +91613,8 @@
     "lit": "yes",
     "maxspeed": "50",
     "name": "Telepes utca",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "concrete",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -91620,7 +91824,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt"
   }
@@ -91659,11 +91864,14 @@
     "cycleway:right": "lane",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
     "parking:right": "lane",
     "parking:right:markings": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt"
   }
@@ -91740,6 +91948,8 @@
     "lit": "yes",
     "name": "Fűrész utca",
     "oneway": "no",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
     "smoothness": "excellent",
     "surface": "asphalt",
     "wikidata": "Q79956677"
@@ -92906,10 +93116,12 @@
     206346050
   ],
   "tags": {
+    "foot": "no",
     "highway": "unclassified",
     "lane_markings": "yes",
     "maxspeed": "50",
     "oneway": "yes",
+    "sidewalk": "no",
     "surface": "asphalt"
   }
 },
@@ -94733,6 +94945,15 @@
     5123129537,
     8850374180,
     7871826634,
+    14032041943,
+    14032041941,
+    14032041938,
+    14032041930,
+    14032041928,
+    14032041926,
+    14032041933,
+    14032041936,
+    14032041947,
     316127989,
     3556928058
   ],
@@ -95425,12 +95646,14 @@
     12487100226
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lanes": "2",
     "lcn": "proposed",
     "lit": "yes",
     "name": "Horvát Boldizsár utca",
     "parking:both": "no",
+    "sidewalk:both": "separate",
     "surface": "asphalt",
     "trolley_wire": "no"
   }
@@ -102684,7 +102907,9 @@
   "nodes": [
     84681220,
     1656730586,
+    14028525378,
     2942980493,
+    14028525377,
     2942980492,
     244932763,
     2942980491,
@@ -102692,8 +102917,11 @@
     3232816356,
     280317681,
     280317705,
+    14028525376,
     9635624493,
     1018970521,
+    14028525375,
+    14028525374,
     10879210019,
     10879210027,
     244933869,
@@ -108143,7 +108371,9 @@
     "cycleway:both": "no",
     "highway": "tertiary",
     "lit": "yes",
+    "maxspeed": "50",
     "name": "Lőrinci út",
+    "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
 },
@@ -108934,11 +109164,17 @@
   ],
   "tags": {
     "bridge": "yes",
+    "cycleway:both": "no",
     "highway": "residential",
+    "lane_markings": "no",
     "layer": "1",
     "lit": "yes",
+    "maxweight:signed": "no",
     "name": "Istvánffy utca",
-    "oneway": "no"
+    "oneway": "no",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
+    "surface": "sett"
   }
 },
 {
@@ -109156,11 +109392,14 @@
     235811315
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lane_markings": "no",
     "lit": "yes",
     "name": "Laky Adolf utca",
     "oneway": "yes",
+    "oneway:bicycle": "no",
+    "sidewalk:both": "separate",
     "surface": "asphalt"
   }
 },
@@ -119582,8 +119821,10 @@
   "nodes": [
     1936905686,
     4686804911,
+    14020718126,
     4686718636,
     1306682182,
+    14020718125,
     1936905632
   ],
   "tags": {
@@ -120066,6 +120307,7 @@
   "nodes": [
     1704971565,
     12486592693,
+    14020718128,
     1936905723
   ],
   "tags": {
@@ -121635,6 +121877,7 @@
     1942501919
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lane_markings": "no",
     "lit": "yes",
@@ -121795,6 +122038,7 @@
     1145941670
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lanes": "2",
     "lit": "yes",
@@ -125441,6 +125685,8 @@
     7385481687,
     7385412681,
     8358204154,
+    14020718112,
+    14020718110,
     509580136,
     1947606425,
     509580311
@@ -132171,9 +132417,12 @@
     "cycleway:right": "lane",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "through|right|"
@@ -137034,6 +137283,7 @@
   "id": 240317363,
   "nodes": [
     527831142,
+    14020565813,
     527831143
   ],
   "tags": {
@@ -138766,7 +139016,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "merge_to_right|through|"
@@ -140719,6 +140970,7 @@
     2617472593
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lane_markings": "no",
     "maxspeed": "50",
@@ -141463,6 +141715,7 @@
     651538661
   ],
   "tags": {
+    "cycleway:right": "no",
     "foot": "use_sidepath",
     "highway": "secondary",
     "lanes": "2",
@@ -141481,6 +141734,7 @@
     1104501421
   ],
   "tags": {
+    "cycleway:right": "no",
     "foot": "yes",
     "highway": "secondary",
     "lanes": "2",
@@ -143255,13 +143509,15 @@
     293934372
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "2",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "good",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
@@ -143279,10 +143535,14 @@
     297525708
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
+    "sidewalk": "left",
+    "sidewalk:left:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -147141,10 +147401,14 @@
     2929809911
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -147340,6 +147604,8 @@
     "lit": "yes",
     "maxspeed": "30",
     "name": "Jávorka Ádám utca",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -147378,6 +147644,7 @@
     735123387,
     1411943249,
     1411943238,
+    14020836970,
     735120871
   ],
   "tags": {
@@ -150137,6 +150404,8 @@
     "maxspeed:type": "sign",
     "name": "Ady Endre út",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "surface": "asphalt"
   }
 },
@@ -150951,6 +151220,9 @@
     "oneway": "yes",
     "oneway:bicycle": "no",
     "psv": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "sidewalk:right:surface": "asphalt",
     "smoothness": "excellent",
     "surface": "asphalt",
     "vehicle": "destination",
@@ -159559,6 +159831,7 @@
   "tags": {
     "highway": "unclassified",
     "lanes": "2",
+    "name": "Bevásárló utca",
     "sidewalk": "left",
     "surface": "asphalt"
   }
@@ -162598,7 +162871,8 @@
   ],
   "tags": {
     "highway": "service",
-    "name": "Zsivora park"
+    "name": "Zsivora park",
+    "surface": "asphalt"
   }
 },
 {
@@ -163550,6 +163824,8 @@
     "maxspeed": "30",
     "maxweight:signed": "no",
     "name": "Czobor utca",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:zone:30",
     "surface": "sett",
     "zone:maxspeed": "HU:30"
@@ -163629,6 +163905,7 @@
     "maxweight:signed": "no",
     "name": "Ilosvai Selymes utca",
     "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -163701,7 +163978,11 @@
     "cycleway:both": "no",
     "highway": "tertiary",
     "lanes": "2",
+    "lit": "yes",
     "name": "Erzsébet királyné útja",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "sidewalk:right:surface": "asphalt",
     "surface": "asphalt",
     "trolley_wire": "no",
     "turn:lanes:forward": "merge_to_right"
@@ -166000,6 +166281,7 @@
     2600212819,
     3556928059,
     1356382160,
+    14032041973,
     9704541804,
     9704541783,
     494331076
@@ -167013,6 +167295,7 @@
     130615084
   ],
   "tags": {
+    "cycleway:right": "no",
     "foot": "use_sidepath",
     "highway": "secondary",
     "lanes": "1",
@@ -168061,10 +168344,14 @@
     8375371490
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "2",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Rákospatak utca",
+    "sidewalk:both": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -170416,6 +170703,7 @@
   "nodes": [
     3556928058,
     1356382152,
+    14032041956,
     8672640520,
     6419387993
   ],
@@ -170848,6 +171136,7 @@
     651538637
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lane_markings": "no",
     "lanes": "1",
@@ -170871,12 +171160,17 @@
     221623007
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "tertiary",
     "lanes": "2",
     "lcn": "proposed",
+    "lit": "yes",
     "maxspeed": "50",
     "maxspeed:type": "sign",
     "name": "Erzsébet királyné útja",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "sidewalk:right:surface": "asphalt",
     "surface": "asphalt",
     "trolley_wire": "no"
   }
@@ -170913,12 +171207,15 @@
     2918167647
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -170932,8 +171229,10 @@
     651538604
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
@@ -170979,6 +171278,7 @@
     1388338043
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lane_markings": "yes",
     "lanes": "2",
@@ -170986,6 +171286,8 @@
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -170998,11 +171300,13 @@
     277031758
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lanes": "2",
     "lcn": "proposed",
     "lit": "yes",
     "name": "Horvát Boldizsár utca",
+    "sidewalk:both": "separate",
     "surface": "asphalt",
     "trolley_wire": "yes"
   }
@@ -171018,11 +171322,13 @@
     192602231
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lanes": "2",
     "lcn": "proposed",
     "lit": "yes",
     "name": "Horvát Boldizsár utca",
+    "sidewalk:both": "separate",
     "surface": "asphalt",
     "trolley_wire": "no"
   }
@@ -171068,11 +171374,15 @@
     1388337972
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -171086,11 +171396,15 @@
     651538629
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt",
     "turn:lanes": "through|through;right"
@@ -171106,11 +171420,15 @@
     297525708
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -171150,11 +171468,15 @@
     2929809915
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt",
     "turn:lanes": "through|through"
@@ -171304,11 +171626,15 @@
     293934410
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "3",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -171323,10 +171649,15 @@
     2929809793
   ],
   "tags": {
+    "cycleway:right": "no",
+    "foot": "no",
     "highway": "secondary_link",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -172371,6 +172702,8 @@
     "lit": "yes",
     "maxspeed": "30",
     "name": "Rákospatak utca",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
     "surface": "asphalt"
   }
 },
@@ -172409,10 +172742,14 @@
     297504650
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "tertiary",
+    "lane_markings": "no",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Rákospatak utca",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -173108,6 +173445,7 @@
     101477136
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "tertiary",
     "lanes": "2",
     "lit": "yes",
@@ -175057,7 +175395,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt"
   }
@@ -176795,7 +177134,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "left;reverse|through;right|"
@@ -176819,7 +177159,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt"
   }
@@ -177877,7 +178218,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "through|right|"
@@ -177900,7 +178242,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt"
   }
@@ -179060,6 +179403,7 @@
     12821334485,
     283686579,
     12821334486,
+    14028525370,
     12821334487,
     3556928062,
     12821334488,
@@ -180919,6 +181263,7 @@
     3984682662
   ],
   "tags": {
+    "cycleway:right": "no",
     "destination": "Centrum",
     "foot": "no",
     "highway": "primary",
@@ -182038,11 +182383,15 @@
     2929809797
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt",
     "turn:lanes": "through|through"
@@ -182059,11 +182408,15 @@
     4028659590
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt",
     "turn:lanes": "reverse;left|through"
@@ -182081,12 +182434,15 @@
     297525851
   ],
   "tags": {
+    "cycleway:right": "no",
+    "foot": "no",
     "highway": "secondary_link",
     "lanes": "1",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk": "no",
     "source": "survey;FÖMI ortofotó 2005",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
@@ -182842,6 +183198,7 @@
     142325509
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "2",
     "maxspeed:type": "HU:urban",
@@ -185925,7 +186282,8 @@
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -185941,12 +186299,14 @@
     651538655
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
     "lit": "yes",
     "maxspeed": "50",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "surface": "asphalt"
   }
 },
@@ -186472,8 +186832,11 @@
   "id": 418641997,
   "nodes": [
     1936905608,
+    14020718122,
     6343651502,
+    14020718123,
     1936905619,
+    14020718124,
     1936905632
   ],
   "tags": {
@@ -188852,6 +189215,7 @@
   "id": 450506635,
   "nodes": [
     287348282,
+    14032041962,
     6982105280,
     10940627338,
     4690301651,
@@ -189096,6 +189460,7 @@
     177328283
   ],
   "tags": {
+    "foot": "no",
     "highway": "tertiary",
     "lit": "yes",
     "maxspeed": "50",
@@ -189113,6 +189478,7 @@
     280349422
   ],
   "tags": {
+    "foot": "no",
     "highway": "tertiary",
     "lit": "yes",
     "maxspeed": "50",
@@ -190198,6 +190564,8 @@
   "nodes": [
     4599012398,
     4599012401,
+    14020565809,
+    14020565810,
     4599012399,
     4599012402
   ],
@@ -194405,7 +194773,8 @@
     "oneway": "yes",
     "sidewalk": "both",
     "sidewalk:both:surface": "asphalt",
-    "surface": "asphalt"
+    "surface": "asphalt",
+    "turn:lanes": "left|right"
   }
 },
 {
@@ -194444,6 +194813,8 @@
     "maxspeed:type": "sign",
     "name": "Ady Endre út",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "surface": "asphalt"
   }
 },
@@ -195108,10 +195479,13 @@
     283669357
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "unclassified",
     "junction": "roundabout",
     "lanes": "2",
     "maxspeed": "50",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "surface": "asphalt"
   }
 },
@@ -195621,6 +195995,10 @@
   "nodes": [
     84681220,
     8516246364,
+    14028525386,
+    14028525383,
+    14028525397,
+    14028530401,
     6251464340,
     84681414
   ],
@@ -195750,6 +196128,7 @@
     287912453,
     287912306,
     8741422810,
+    14030875626,
     8968599177,
     8968599178,
     101485628,
@@ -196142,12 +196521,6 @@
   "type": "way",
   "id": 516378703,
   "nodes": [
-    2938450849,
-    5041001558,
-    5041001559,
-    5132352537,
-    5132352539,
-    1314893841,
     979020438,
     5128014105,
     979020380,
@@ -196162,6 +196535,8 @@
     "highway": "residential",
     "maxspeed": "30",
     "name": "Kassai utca",
+    "sidewalk:left": "yes",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -197977,6 +198352,7 @@
     "maxspeed": "30",
     "name": "Lőcsei út",
     "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -198000,9 +198376,12 @@
   ],
   "tags": {
     "highway": "residential",
+    "lit": "yes",
     "maxspeed": "30",
     "name": "Kerékgyártó utca",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -198045,10 +198424,15 @@
     1388337988
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "2",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -199903,6 +200287,8 @@
     "lit": "yes",
     "maxspeed": "50",
     "name": "Rákospatak utca",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -199915,10 +200301,13 @@
     3319129790
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lane_markings": "no",
     "lit": "yes",
     "name": "Czobor utca",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "surface": "asphalt"
   }
 },
@@ -199930,11 +200319,13 @@
     3319129788
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lane_markings": "no",
     "lit": "yes",
     "name": "Ilosvai Selymes utca",
     "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "surface": "asphalt"
   }
 },
@@ -199949,11 +200340,14 @@
     297493736
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "tertiary",
     "lanes": "2",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Rákospatak utca",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -199969,11 +200363,14 @@
     243532621
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lane_markings": "no",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Kerékgyártó utca",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -199996,8 +200393,11 @@
   ],
   "tags": {
     "highway": "residential",
+    "lit": "yes",
     "maxspeed": "30",
     "name": "Ilosvai Selymes utca",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -206753,6 +207153,7 @@
     2617472590
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lane_markings": "yes",
     "lanes": "2",
@@ -210584,6 +210985,7 @@
     6008655776
   ],
   "tags": {
+    "cycleway:right": "no",
     "destination": "Csepel;Kőbánya",
     "highway": "primary_link",
     "lanes": "2",
@@ -210609,6 +211011,7 @@
   ],
   "tags": {
     "bus:lanes": "yes|yes|designated",
+    "cycleway:right": "no",
     "destination:lanes": "Centrum | Centrum;Csepel;Kőbánya | Csepel;Kőbánya",
     "foot": "no",
     "highway": "primary",
@@ -210947,6 +211350,8 @@
     "maxspeed": "50",
     "name": "Simonyi Zsigmond utca",
     "oneway": "yes",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -212708,6 +213113,7 @@
     280685350
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lanes": "1",
     "maxspeed:type": "HU:urban",
@@ -212727,6 +213133,7 @@
     13500664576
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lanes": "3",
     "lanes:backward": "1",
@@ -212782,7 +213189,7 @@
     "cycleway:right": "lane",
     "cycleway:right:lane": "exclusive",
     "highway": "tertiary",
-    "lanes": "2",
+    "lanes": "1",
     "lcn": "proposed",
     "maxspeed:type": "HU:urban",
     "name": "Ady Endre út",
@@ -212800,9 +213207,8 @@
     280685330
   ],
   "tags": {
-    "cycleway:left": "no",
-    "cycleway:right": "shared_lane",
-    "cycleway:right:lane": "pictogram",
+    "cycleway:right": "lane",
+    "cycleway:right:lane": "exclusive",
     "highway": "tertiary",
     "lanes": "2",
     "lcn": "proposed",
@@ -213355,6 +213761,9 @@
     "maxspeed:type": "HU:urban",
     "name": "Báthory utca",
     "oneway": "yes",
+    "parking:left": "lane",
+    "parking:left:orientation": "parallel",
+    "parking:right": "no",
     "sidewalk": "both",
     "sidewalk:both:surface": "asphalt",
     "surface": "asphalt"
@@ -218181,6 +218590,7 @@
   "id": 685095611,
   "nodes": [
     6419387993,
+    14032041964,
     316128120
   ],
   "tags": {
@@ -223932,8 +224342,11 @@
   ],
   "tags": {
     "highway": "residential",
+    "lit": "yes",
     "maxspeed": "30",
     "name": "Ilosvai Selymes tér",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "surface": "asphalt"
   }
 },
@@ -226166,6 +226579,7 @@
     277032523
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "1",
     "lit": "yes",
@@ -228662,6 +229076,7 @@
     651538627
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "1",
     "lit": "yes",
@@ -229679,8 +230094,10 @@
   "nodes": [
     4690407116,
     494329890,
+    14032041965,
     494329891,
     6419385973,
+    14032041967,
     494329470
   ],
   "tags": {
@@ -229702,19 +230119,6 @@
     "highway": "residential",
     "name": "Ábrahám Géza utca",
     "oneway": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 843859307,
-  "nodes": [
-    7871826630,
-    7871826631
-  ],
-  "tags": {
-    "footway": "sidewalk",
-    "highway": "residential",
-    "surface": "paving_stones"
   }
 },
 {
@@ -230301,6 +230705,7 @@
   "nodes": [
     1947606413,
     5561331022,
+    14018496217,
     509579968
   ],
   "tags": {
@@ -234020,10 +234425,14 @@
     8375161371
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -234039,10 +234448,14 @@
     2929809915
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -234058,10 +234471,14 @@
     2929809912
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -234075,11 +234492,15 @@
     1989001326
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -234092,11 +234513,15 @@
     651538627
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -234110,11 +234535,15 @@
     12481459860
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt",
     "turn:lanes": "through|through"
@@ -234128,8 +234557,10 @@
     2929809916
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
@@ -234150,12 +234581,15 @@
     651538636
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "1",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -234168,12 +234602,15 @@
     1388337972
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "1",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -234187,10 +234624,14 @@
     2929809912
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -234203,12 +234644,15 @@
     2929809911
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "tertiary",
     "lanes": "1",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -234223,10 +234667,14 @@
     2929809797
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -234240,10 +234688,14 @@
     1388338058
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "tertiary",
+    "lane_markings": "yes",
+    "lanes": "2",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Rákospatak utca",
+    "sidewalk:both": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -234262,6 +234714,8 @@
     "lit": "yes",
     "maxspeed": "30",
     "name": "Rákospatak utca",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "no",
     "surface": "asphalt"
   }
 },
@@ -238292,6 +238746,7 @@
   ],
   "tags": {
     "bus:lanes": "yes|yes|designated",
+    "cycleway:right": "no",
     "destination": "Centrum|Centrum;Csepel;Kőbánya|Csepel;Kőbánya",
     "foot": "no",
     "highway": "primary",
@@ -240633,10 +241088,13 @@
     "cycleway:right": "lane",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
     "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "left|through;right|"
@@ -245773,9 +246231,12 @@
     "cycleway:both": "no",
     "highway": "tertiary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed:type": "HU:urban",
     "name": "Erzsébet királyné útja",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "surface": "asphalt",
     "trolley_wire": "no"
   }
@@ -245796,6 +246257,9 @@
     "lit": "yes",
     "maxspeed:type": "HU:urban",
     "name": "Erzsébet királyné útja",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "sidewalk:right:surface": "asphalt",
     "surface": "asphalt",
     "trolley_wire": "no"
   }
@@ -247606,12 +248070,14 @@
     243533046
   ],
   "tags": {
-    "cycleway:left": "lane",
+    "cycleway:left": "no",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
     "highway": "residential",
     "lit": "yes",
     "maxspeed": "30",
     "name": "Lőcsei út",
-    "sidewalk": "both",
+    "sidewalk": "no",
     "source:maxspeed": "HU:zone:30",
     "surface": "asphalt",
     "zone:maxspeed": "HU:30"
@@ -247636,7 +248102,7 @@
     "name": "Lőcsei út",
     "oneway": "yes",
     "oneway:bicycle": "no",
-    "sidewalk": "both",
+    "sidewalk": "no",
     "surface": "asphalt"
   }
 },
@@ -251121,8 +251587,12 @@
     "layer": "1",
     "lit": "yes",
     "maxspeed": "30",
+    "maxweight:signed": "no",
     "name": "Istvánffy utca",
     "oneway": "no",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
+    "surface": "sett",
     "zone:maxspeed": "HU:30"
   }
 },
@@ -254788,9 +255258,12 @@
     "cycleway:right": "lane",
     "highway": "secondary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt"
   }
@@ -255058,12 +255531,15 @@
     11109231771
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "4",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "good",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
@@ -255869,12 +256345,17 @@
   ],
   "tags": {
     "access:lanes:forward": "no|yes",
+    "cycleway:both": "no",
     "highway": "tertiary",
     "lanes": "3",
     "lanes:backward": "1",
     "lanes:forward": "2",
+    "lit": "yes",
     "name": "Erzsébet királyné útja",
     "psv:lanes:forward": "designated|yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "sidewalk:right:surface": "asphalt",
     "surface": "asphalt",
     "trolley_wire": "no",
     "turn:lanes:forward": "|through;right"
@@ -255890,12 +256371,17 @@
   ],
   "tags": {
     "access:lanes:forward": "no|yes",
+    "cycleway:both": "no",
     "highway": "tertiary",
     "lanes": "4",
     "lanes:backward": "2",
     "lanes:forward": "2",
+    "lit": "yes",
     "name": "Erzsébet királyné útja",
     "psv:lanes:forward": "designated|yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "sidewalk:right:surface": "asphalt",
     "surface": "asphalt",
     "trolley_wire": "no",
     "turn:lanes:forward": "|through;right"
@@ -262870,9 +263356,12 @@
     "cycleway:right": "lane",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "through|right|"
@@ -262929,8 +263418,11 @@
     "lanes": "2",
     "layer": "1",
     "maxspeed": "50",
+    "maxweight:signed": "no",
     "name": "Csömöri út",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "through|through;right|"
@@ -263401,11 +263893,15 @@
     2929809793
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -263419,11 +263915,15 @@
     2918167647
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Nagy Lajos király útja",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt",
     "turn:lanes": "through|through"
@@ -263612,6 +264112,7 @@
     12495609942,
     8968599179,
     287912248,
+    14030875627,
     8741422800,
     287912250,
     287912251,
@@ -264059,6 +264560,9 @@
     "oneway": "yes",
     "oneway:bicycle": "no",
     "psv": "yes",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "sidewalk:right:surface": "asphalt",
     "smoothness": "excellent",
     "surface": "asphalt",
     "vehicle": "destination",
@@ -266169,6 +266673,7 @@
     "bicycle": "use_sidepath",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
@@ -266192,6 +266697,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
@@ -266217,6 +266723,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
@@ -266243,6 +266750,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "overtaking": "no",
@@ -266275,6 +266783,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "overtaking": "no",
@@ -266300,6 +266809,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "overtaking": "no",
@@ -266329,6 +266839,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
@@ -266354,6 +266865,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
@@ -266840,11 +267352,14 @@
     146886523
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "tertiary",
     "lanes": "2",
     "lit": "yes",
     "maxspeed": "50",
     "name": "Rákospatak utca",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
   }
@@ -267248,6 +267763,7 @@
     "lanes": "4",
     "lanes:backward": "2",
     "lanes:forward": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "psv:lanes:backward": "designated|yes",
@@ -267271,6 +267787,7 @@
     "bicycle": "use_sidepath",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
@@ -267288,6 +267805,7 @@
     12991612508
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
     "oneway": "yes",
@@ -267310,6 +267828,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "overtaking": "no",
@@ -267331,6 +267850,7 @@
     12990228305
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
     "oneway": "yes",
@@ -267353,6 +267873,7 @@
     "lit": "yes",
     "name": "Must utca",
     "oneway": "yes",
+    "sidewalk": "no",
     "smoothness": "excellent",
     "surface": "asphalt"
   }
@@ -267371,6 +267892,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "overtaking": "no",
@@ -267389,6 +267911,7 @@
     243533046
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
     "oneway": "yes",
@@ -267410,6 +267933,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
@@ -267433,6 +267957,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
@@ -267472,9 +267997,12 @@
     "cycleway:right": "lane",
     "highway": "secondary",
     "lanes": "3",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "left|through|right"
@@ -267495,9 +268023,12 @@
     "cycleway:right": "lane",
     "highway": "secondary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt"
   }
@@ -267516,9 +268047,12 @@
     "cycleway:right": "lane",
     "highway": "secondary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt"
   }
@@ -267543,6 +268077,8 @@
     "oneway": "yes",
     "parking:right": "lane",
     "parking:right:markings": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
@@ -268234,6 +268770,7 @@
     "bicycle": "use_sidepath",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
@@ -268712,6 +269249,7 @@
     130231213
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "tertiary",
     "lanes": "3",
     "lanes:backward": "1",
@@ -268719,6 +269257,8 @@
     "lit": "yes",
     "maxspeed": "50",
     "name": "Rákospatak utca",
+    "sidewalk": "left",
+    "sidewalk:left:surface": "asphalt",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt",
     "turn:lanes:forward": "left|through;right"
@@ -268755,6 +269295,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "overtaking": "no",
@@ -268784,6 +269325,8 @@
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt",
@@ -268847,6 +269390,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "no",
@@ -268874,6 +269418,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
@@ -268895,6 +269440,7 @@
     "bicycle": "use_sidepath",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "smoothness": "excellent",
@@ -268913,6 +269459,7 @@
     "bicycle:forward": "use_sidepath",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "source:maxspeed": "HU:urban",
@@ -268952,7 +269499,8 @@
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "through|right|"
@@ -268977,7 +269525,8 @@
     "name": "Bosnyák tér",
     "oneway": "yes",
     "psv:lanes": "designated|yes|",
-    "sidewalk": "right",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "merge_to_right|through|"
@@ -268993,6 +269542,7 @@
     244934861
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lane_markings": "no",
     "maxspeed": "50",
@@ -269012,6 +269562,7 @@
     1388337951
   ],
   "tags": {
+    "cycleway:right": "no",
     "foot": "yes",
     "highway": "secondary",
     "lanes": "2",
@@ -269037,6 +269588,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
@@ -269054,6 +269606,7 @@
     12880971400
   ],
   "tags": {
+    "cycleway:right": "no",
     "foot": "yes",
     "highway": "secondary",
     "lanes": "2",
@@ -269083,6 +269636,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
@@ -269101,11 +269655,14 @@
     3475038241
   ],
   "tags": {
+    "cycleway:left": "no",
     "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
     "highway": "residential",
     "lane_markings": "no",
     "lit": "yes",
     "name": "Lőcsei út",
+    "sidewalk": "no",
     "surface": "asphalt"
   }
 },
@@ -269120,6 +269677,7 @@
     5268668587
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lane_markings": "no",
     "lit": "yes",
@@ -269127,6 +269685,7 @@
     "oneway": "yes",
     "oneway:bicycle": "no",
     "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "surface": "asphalt"
   }
 },
@@ -269138,6 +269697,7 @@
     5268668582
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lane_markings": "no",
     "lit": "yes",
@@ -269145,6 +269705,7 @@
     "oneway": "yes",
     "oneway:bicycle": "no",
     "sidewalk": "both",
+    "sidewalk:both:surface": "asphalt",
     "surface": "asphalt"
   }
 },
@@ -269156,11 +269717,14 @@
     243533046
   ],
   "tags": {
+    "cycleway:left": "no",
     "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
     "highway": "residential",
     "lane_markings": "no",
     "lit": "yes",
     "name": "Lőcsei út",
+    "sidewalk": "no",
     "surface": "asphalt"
   }
 },
@@ -269177,6 +269741,7 @@
     "cycleway:both": "no",
     "highway": "service",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Bosnyák tér",
     "oneway": "yes",
@@ -269923,6 +270488,7 @@
     683240603
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lane_markings": "no",
     "maxspeed:type": "HU:urban",
@@ -273321,6 +273887,7 @@
     683240603
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
     "lanes": "3",
     "lanes:backward": "1",
@@ -274686,6 +275253,7 @@
     "bicycle": "use_sidepath",
     "highway": "secondary",
     "lanes": "2",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
@@ -274711,6 +275279,8 @@
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt",
@@ -274725,6 +275295,7 @@
     12880971368
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
     "oneway": "yes",
@@ -274742,6 +275313,7 @@
     13704578877
   ],
   "tags": {
+    "cycleway:right": "no",
     "highway": "secondary_link",
     "lanes": "1",
     "oneway": "yes",
@@ -274764,10 +275336,13 @@
     "cycleway:right:lane": "exclusive",
     "highway": "secondary",
     "lanes": "1",
+    "lit": "yes",
     "maxspeed": "50",
     "name": "Csömöri út",
     "oneway": "yes",
     "parking:both": "no",
+    "sidewalk:left": "no",
+    "sidewalk:right": "separate",
     "smoothness": "excellent",
     "surface": "asphalt",
     "turn:lanes": "through;right|"
@@ -274879,6 +275454,8 @@
     "maxspeed:type": "HU:urban",
     "name": "Ady Endre út",
     "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "asphalt",
     "surface": "asphalt"
   }
 },
@@ -275053,10 +275630,13 @@
     235789460
   ],
   "tags": {
+    "cycleway:both": "no",
     "highway": "residential",
+    "lane_markings": "no",
     "lit": "yes",
     "name": "Columbus utca",
     "oneway": "yes",
+    "oneway:bicycle": "no",
     "parking:both:fee": "no",
     "parking:both:fee:conditional": "yes @ (Mo-Fr 08:00-18:00)",
     "parking:both:maxstay:conditional": "3 hours @ (Mo-Fr 08:00-18:00)",
@@ -275064,6 +275644,7 @@
     "parking:both:zone": "C",
     "parking:left": "lane",
     "parking:right": "on_kerb",
+    "sidewalk:both": "separate",
     "surface": "asphalt"
   }
 },
@@ -275727,6 +276308,9 @@
     "maxspeed:type": "HU:urban",
     "name": "Báthory utca",
     "oneway": "yes",
+    "parking:left": "lane",
+    "parking:left:orientation": "parallel",
+    "parking:right": "no",
     "sidewalk": "both",
     "sidewalk:left:surface": "asphalt",
     "sidewalk:right:surface": "paving_stones",
@@ -275934,6 +276518,28 @@
     "sidewalk": "right",
     "source:maxspeed": "HU:urban",
     "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1541107711,
+  "nodes": [
+    2938450849,
+    5041001558,
+    5041001559,
+    5132352537,
+    5132352539,
+    1314893841,
+    979020438
+  ],
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "30",
+    "name": "Kassai utca",
+    "sidewalk": "both",
+    "source:maxspeed": "HU:zone:30",
+    "surface": "asphalt",
+    "zone:maxspeed": "HU:30"
   }
 },
 {
@@ -317770,6 +318376,12 @@
 },
 {
   "type": "node",
+  "id": 14028525370,
+  "lat": 47.4361291,
+  "lon": 19.1095173
+},
+{
+  "type": "node",
   "id": 84682582,
   "lat": 47.4148322,
   "lon": 19.1108261
@@ -319223,8 +319835,8 @@
 {
   "type": "node",
   "id": 6349988941,
-  "lat": 47.4218089,
-  "lon": 19.1221332
+  "lat": 47.4218016,
+  "lon": 19.1221399
 },
 {
   "type": "node",
@@ -319297,18 +319909,6 @@
   "id": 7871826627,
   "lat": 47.4216526,
   "lon": 19.1186614
-},
-{
-  "type": "node",
-  "id": 7871826630,
-  "lat": 47.4212508,
-  "lon": 19.1191226
-},
-{
-  "type": "node",
-  "id": 7871826631,
-  "lat": 47.4214923,
-  "lon": 19.1188563
 },
 {
   "type": "node",
@@ -319465,6 +320065,60 @@
   "id": 13484534163,
   "lat": 47.4198187,
   "lon": 19.1209364
+},
+{
+  "type": "node",
+  "id": 14032041926,
+  "lat": 47.4214198,
+  "lon": 19.1211029
+},
+{
+  "type": "node",
+  "id": 14032041928,
+  "lat": 47.4213018,
+  "lon": 19.1209018
+},
+{
+  "type": "node",
+  "id": 14032041930,
+  "lat": 47.4212087,
+  "lon": 19.1207431
+},
+{
+  "type": "node",
+  "id": 14032041933,
+  "lat": 47.4214983,
+  "lon": 19.1212366
+},
+{
+  "type": "node",
+  "id": 14032041936,
+  "lat": 47.4216522,
+  "lon": 19.1214988
+},
+{
+  "type": "node",
+  "id": 14032041938,
+  "lat": 47.4210933,
+  "lon": 19.1205464
+},
+{
+  "type": "node",
+  "id": 14032041941,
+  "lat": 47.4209562,
+  "lon": 19.1203128
+},
+{
+  "type": "node",
+  "id": 14032041943,
+  "lat": 47.4208298,
+  "lon": 19.1200975
+},
+{
+  "type": "node",
+  "id": 14032041947,
+  "lat": 47.4218064,
+  "lon": 19.1217617
 },
 {
   "type": "node",
@@ -320794,6 +321448,48 @@
 },
 {
   "type": "node",
+  "id": 14032041956,
+  "lat": 47.4230807,
+  "lon": 19.1238486
+},
+{
+  "type": "node",
+  "id": 14032041961,
+  "lat": 47.4225630,
+  "lon": 19.1248160
+},
+{
+  "type": "node",
+  "id": 14032041962,
+  "lat": 47.4226510,
+  "lon": 19.1249664
+},
+{
+  "type": "node",
+  "id": 14032041964,
+  "lat": 47.4232592,
+  "lon": 19.1241432
+},
+{
+  "type": "node",
+  "id": 14032041965,
+  "lat": 47.4237657,
+  "lon": 19.1236516
+},
+{
+  "type": "node",
+  "id": 14032041966,
+  "lat": 47.4233443,
+  "lon": 19.1242867
+},
+{
+  "type": "node",
+  "id": 14032041967,
+  "lat": 47.4238489,
+  "lon": 19.1237917
+},
+{
+  "type": "node",
   "id": 538607319,
   "lat": 47.4237428,
   "lon": 19.1313993
@@ -321365,8 +322061,8 @@
 {
   "type": "node",
   "id": 1356382160,
-  "lat": 47.4307449,
-  "lon": 19.1154301
+  "lat": 47.4307416,
+  "lon": 19.1154449
 },
 {
   "type": "node",
@@ -321685,6 +322381,12 @@
   "id": 12647459745,
   "lat": 47.4309197,
   "lon": 19.1127703
+},
+{
+  "type": "node",
+  "id": 14032041973,
+  "lat": 47.4308885,
+  "lon": 19.1158505
 },
 {
   "type": "node",
@@ -328294,6 +328996,24 @@
 },
 {
   "type": "node",
+  "id": 14028525374,
+  "lat": 47.4480677,
+  "lon": 19.0943273
+},
+{
+  "type": "node",
+  "id": 14028525375,
+  "lat": 47.4483277,
+  "lon": 19.0941825
+},
+{
+  "type": "node",
+  "id": 14028525376,
+  "lat": 47.4492159,
+  "lon": 19.0936868
+},
+{
+  "type": "node",
   "id": 281414802,
   "lat": 47.4417254,
   "lon": 19.1027965
@@ -329482,6 +330202,12 @@
 },
 {
   "type": "node",
+  "id": 13283067116,
+  "lat": 47.4419755,
+  "lon": 19.1019253
+},
+{
+  "type": "node",
   "id": 13283067118,
   "lat": 47.4424538,
   "lon": 19.1013359
@@ -329521,6 +330247,18 @@
   "id": 13299636844,
   "lat": 47.4406846,
   "lon": 19.0985742
+},
+{
+  "type": "node",
+  "id": 14024693393,
+  "lat": 47.4441117,
+  "lon": 19.0998909
+},
+{
+  "type": "node",
+  "id": 14024693396,
+  "lat": 47.4439248,
+  "lon": 19.0995381
 },
 {
   "type": "node",
@@ -332044,6 +332782,30 @@
 },
 {
   "type": "node",
+  "id": 14028525383,
+  "lat": 47.4550090,
+  "lon": 19.0903967
+},
+{
+  "type": "node",
+  "id": 14028525386,
+  "lat": 47.4546877,
+  "lon": 19.0905886
+},
+{
+  "type": "node",
+  "id": 14028525397,
+  "lat": 47.4552883,
+  "lon": 19.0902299
+},
+{
+  "type": "node",
+  "id": 14028530401,
+  "lat": 47.4555545,
+  "lon": 19.0900709
+},
+{
+  "type": "node",
   "id": 84681219,
   "lat": 47.4537635,
   "lon": 19.0928945
@@ -332257,6 +333019,18 @@
   "id": 9785013241,
   "lat": 47.4540208,
   "lon": 19.0948825
+},
+{
+  "type": "node",
+  "id": 14028525377,
+  "lat": 47.4523360,
+  "lon": 19.0919387
+},
+{
+  "type": "node",
+  "id": 14028525378,
+  "lat": 47.4533079,
+  "lon": 19.0913870
 },
 {
   "type": "node",
@@ -364864,6 +365638,12 @@
 },
 {
   "type": "node",
+  "id": 14032272792,
+  "lat": 47.4566901,
+  "lon": 19.1474713
+},
+{
+  "type": "node",
   "id": 26730327,
   "lat": 47.4640259,
   "lon": 19.1429821
@@ -367762,6 +368542,12 @@
 },
 {
   "type": "node",
+  "id": 13479604327,
+  "lat": 47.4556823,
+  "lon": 19.1508377
+},
+{
+  "type": "node",
   "id": 13479604351,
   "lat": 47.4565254,
   "lon": 19.1521201
@@ -367777,6 +368563,12 @@
   "id": 13481574571,
   "lat": 47.4538337,
   "lon": 19.1534394
+},
+{
+  "type": "node",
+  "id": 14032272790,
+  "lat": 47.4553125,
+  "lon": 19.1502819
 },
 {
   "type": "node",
@@ -371009,14 +371801,14 @@
 {
   "type": "node",
   "id": 527831142,
-  "lat": 47.4508655,
-  "lon": 19.1663329
+  "lat": 47.4508705,
+  "lon": 19.1663097
 },
 {
   "type": "node",
   "id": 527831145,
-  "lat": 47.4503826,
-  "lon": 19.1674837
+  "lat": 47.4503630,
+  "lon": 19.1675111
 },
 {
   "type": "node",
@@ -371039,14 +371831,14 @@
 {
   "type": "node",
   "id": 527831152,
-  "lat": 47.4491885,
-  "lon": 19.1663903
+  "lat": 47.4491777,
+  "lon": 19.1664138
 },
 {
   "type": "node",
   "id": 527831153,
-  "lat": 47.4497869,
-  "lon": 19.1669230
+  "lat": 47.4497687,
+  "lon": 19.1669536
 },
 {
   "type": "node",
@@ -371425,6 +372217,18 @@
   "id": 13481574581,
   "lat": 47.4478938,
   "lon": 19.1674800
+},
+{
+  "type": "node",
+  "id": 14020565813,
+  "lat": 47.4509064,
+  "lon": 19.1661960
+},
+{
+  "type": "node",
+  "id": 14020565814,
+  "lat": 47.4508313,
+  "lon": 19.1664250
 },
 {
   "type": "node",
@@ -372449,8 +373253,8 @@
 {
   "type": "node",
   "id": 1829599792,
-  "lat": 47.4441876,
-  "lon": 19.1811430
+  "lat": 47.4441810,
+  "lon": 19.1811549
 },
 {
   "type": "node",
@@ -372665,14 +373469,14 @@
 {
   "type": "node",
   "id": 12472867278,
-  "lat": 47.4442175,
-  "lon": 19.1811668
+  "lat": 47.4443310,
+  "lon": 19.1812849
 },
 {
   "type": "node",
   "id": 12472867279,
-  "lat": 47.4441697,
-  "lon": 19.1812812
+  "lat": 47.4442208,
+  "lon": 19.1813301
 },
 {
   "type": "node",
@@ -373355,8 +374159,8 @@
 {
   "type": "node",
   "id": 293396154,
-  "lat": 47.4448564,
-  "lon": 19.1816756
+  "lat": 47.4448148,
+  "lon": 19.1817014
 },
 {
   "type": "node",
@@ -373685,8 +374489,8 @@
 {
   "type": "node",
   "id": 3131738381,
-  "lat": 47.4448976,
-  "lon": 19.1818678
+  "lat": 47.4448863,
+  "lon": 19.1818993
 },
 {
   "type": "node",
@@ -373697,14 +374501,14 @@
 {
   "type": "node",
   "id": 4142392951,
-  "lat": 47.4450835,
-  "lon": 19.1818704
+  "lat": 47.4450668,
+  "lon": 19.1819110
 },
 {
   "type": "node",
   "id": 4142392952,
-  "lat": 47.4450387,
-  "lon": 19.1819841
+  "lat": 47.4450249,
+  "lon": 19.1820184
 },
 {
   "type": "node",
@@ -373721,8 +374525,8 @@
 {
   "type": "node",
   "id": 6423040233,
-  "lat": 47.4448159,
-  "lon": 19.1817979
+  "lat": 47.4448021,
+  "lon": 19.1818257
 },
 {
   "type": "node",
@@ -373961,14 +374765,14 @@
 {
   "type": "node",
   "id": 3032617495,
-  "lat": 47.4458789,
-  "lon": 19.1827187
+  "lat": 47.4458632,
+  "lon": 19.1827298
 },
 {
   "type": "node",
   "id": 3032629693,
-  "lat": 47.4459209,
-  "lon": 19.1825887
+  "lat": 47.4459015,
+  "lon": 19.1826156
 },
 {
   "type": "node",
@@ -374453,8 +375257,8 @@
 {
   "type": "node",
   "id": 4599012398,
-  "lat": 47.4540191,
-  "lon": 19.1678619
+  "lat": 47.4540238,
+  "lon": 19.1678074
 },
 {
   "type": "node",
@@ -374471,8 +375275,8 @@
 {
   "type": "node",
   "id": 4599012401,
-  "lat": 47.4538580,
-  "lon": 19.1678140
+  "lat": 47.4538745,
+  "lon": 19.1677777
 },
 {
   "type": "node",
@@ -374713,6 +375517,18 @@
   "id": 13755773541,
   "lat": 47.4550136,
   "lon": 19.1667766
+},
+{
+  "type": "node",
+  "id": 14020565809,
+  "lat": 47.4537039,
+  "lon": 19.1677197
+},
+{
+  "type": "node",
+  "id": 14020565810,
+  "lat": 47.4536236,
+  "lon": 19.1676710
 },
 {
   "type": "node",
@@ -395782,6 +396598,12 @@
 },
 {
   "type": "node",
+  "id": 14030875627,
+  "lat": 47.4780259,
+  "lon": 19.1225040
+},
+{
+  "type": "node",
   "id": 101484540,
   "lat": 47.4905966,
   "lon": 19.1142076
@@ -398437,6 +399259,12 @@
   "id": 13887366535,
   "lat": 47.4832463,
   "lon": 19.1275785
+},
+{
+  "type": "node",
+  "id": 14030875626,
+  "lat": 47.4791544,
+  "lon": 19.1242676
 },
 {
   "type": "node",
@@ -413158,12 +413986,6 @@
 },
 {
   "type": "node",
-  "id": 2672764550,
-  "lat": 47.4956949,
-  "lon": 19.1138205
-},
-{
-  "type": "node",
   "id": 2673303412,
   "lat": 47.4954451,
   "lon": 19.1138364
@@ -413305,6 +414127,18 @@
   "id": 11844473792,
   "lat": 47.4946521,
   "lon": 19.1138898
+},
+{
+  "type": "node",
+  "id": 14020354616,
+  "lat": 47.4971275,
+  "lon": 19.1151997
+},
+{
+  "type": "node",
+  "id": 14020354623,
+  "lat": 47.4956949,
+  "lon": 19.1138205
 },
 {
   "type": "node",
@@ -413597,8 +414431,8 @@
 {
   "type": "node",
   "id": 2672764608,
-  "lat": 47.4957395,
-  "lon": 19.1173330
+  "lat": 47.4957343,
+  "lon": 19.1173347
 },
 {
   "type": "node",
@@ -431365,6 +432199,12 @@
   "id": 13042185431,
   "lat": 47.4898415,
   "lon": 19.1581263
+},
+{
+  "type": "node",
+  "id": 14023074566,
+  "lat": 47.4845123,
+  "lon": 19.1564363
 },
 {
   "type": "node",
@@ -462664,15 +463504,21 @@
 },
 {
   "type": "node",
-  "id": 7385089708,
-  "lat": 47.4561498,
-  "lon": 19.2150406
-},
-{
-  "type": "node",
   "id": 10698144528,
   "lat": 47.4562317,
   "lon": 19.2148064
+},
+{
+  "type": "node",
+  "id": 14045516048,
+  "lat": 47.4561237,
+  "lon": 19.2150086
+},
+{
+  "type": "node",
+  "id": 14045516049,
+  "lat": 47.4561498,
+  "lon": 19.2150406
 },
 {
   "type": "node",
@@ -463805,8 +464651,8 @@
 {
   "type": "node",
   "id": 1038491486,
-  "lat": 47.4591228,
-  "lon": 19.2186853
+  "lat": 47.4590898,
+  "lon": 19.2187016
 },
 {
   "type": "node",
@@ -463819,6 +464665,12 @@
   "id": 13124032426,
   "lat": 47.4585358,
   "lon": 19.2197090
+},
+{
+  "type": "node",
+  "id": 14045516050,
+  "lat": 47.4583806,
+  "lon": 19.2178072
 },
 {
   "type": "node",
@@ -464230,6 +465082,12 @@
 },
 {
   "type": "node",
+  "id": 14020718115,
+  "lat": 47.4557548,
+  "lon": 19.2345243
+},
+{
+  "type": "node",
   "id": 509580058,
   "lat": 47.4569402,
   "lon": 19.2400879
@@ -464347,6 +465205,18 @@
   "id": 8946322813,
   "lat": 47.4539332,
   "lon": 19.2385059
+},
+{
+  "type": "node",
+  "id": 14020718103,
+  "lat": 47.4555963,
+  "lon": 19.2373854
+},
+{
+  "type": "node",
+  "id": 14020718104,
+  "lat": 47.4567265,
+  "lon": 19.2384847
 },
 {
   "type": "node",
@@ -465115,6 +465985,30 @@
   "id": 13971251667,
   "lat": 47.4610956,
   "lon": 19.2370376
+},
+{
+  "type": "node",
+  "id": 14020718108,
+  "lat": 47.4579168,
+  "lon": 19.2396516
+},
+{
+  "type": "node",
+  "id": 14020718109,
+  "lat": 47.4590005,
+  "lon": 19.2406818
+},
+{
+  "type": "node",
+  "id": 14020718110,
+  "lat": 47.4593759,
+  "lon": 19.2408490
+},
+{
+  "type": "node",
+  "id": 14020718112,
+  "lat": 47.4600752,
+  "lon": 19.2392999
 },
 {
   "type": "node",
@@ -471520,6 +472414,12 @@
 },
 {
   "type": "node",
+  "id": 14018496217,
+  "lat": 47.4560613,
+  "lon": 19.2414730
+},
+{
+  "type": "node",
   "id": 1411943242,
   "lat": 47.4566520,
   "lon": 19.2485880
@@ -471718,6 +472618,24 @@
 },
 {
   "type": "node",
+  "id": 14020718116,
+  "lat": 47.4605646,
+  "lon": 19.2422278
+},
+{
+  "type": "node",
+  "id": 14020836992,
+  "lat": 47.4633275,
+  "lon": 19.2470515
+},
+{
+  "type": "node",
+  "id": 14020836994,
+  "lat": 47.4633508,
+  "lon": 19.2469795
+},
+{
+  "type": "node",
   "id": 735121131,
   "lat": 47.4644463,
   "lon": 19.2544043
@@ -471845,8 +472763,8 @@
 {
   "type": "node",
   "id": 736026539,
-  "lat": 47.4618571,
-  "lon": 19.2557128
+  "lat": 47.4618689,
+  "lon": 19.2557316
 },
 {
   "type": "node",
@@ -476795,8 +477713,8 @@
 {
   "type": "node",
   "id": 12025684861,
-  "lat": 47.4706851,
-  "lon": 19.2378311
+  "lat": 47.4706924,
+  "lon": 19.2378133
 },
 {
   "type": "node",
@@ -487204,6 +488122,12 @@
 },
 {
   "type": "node",
+  "id": 14020836970,
+  "lat": 47.4657940,
+  "lon": 19.2481459
+},
+{
+  "type": "node",
   "id": 9519262,
   "lat": 47.4772270,
   "lon": 19.2451816
@@ -488050,6 +488974,24 @@
 },
 {
   "type": "node",
+  "id": 14020718122,
+  "lat": 47.4686271,
+  "lon": 19.2587673
+},
+{
+  "type": "node",
+  "id": 14020718123,
+  "lat": 47.4694615,
+  "lon": 19.2596371
+},
+{
+  "type": "node",
+  "id": 14020718124,
+  "lat": 47.4702522,
+  "lon": 19.2604933
+},
+{
+  "type": "node",
   "id": 1306682179,
   "lat": 47.4689628,
   "lon": 19.2660520
@@ -488548,6 +489490,12 @@
 },
 {
   "type": "node",
+  "id": 14020718128,
+  "lat": 47.4758913,
+  "lon": 19.2593404
+},
+{
+  "type": "node",
   "id": 1306682182,
   "lat": 47.4711733,
   "lon": 19.2614156
@@ -488863,6 +489811,18 @@
   "id": 12978479513,
   "lat": 47.4774416,
   "lon": 19.2622401
+},
+{
+  "type": "node",
+  "id": 14020718125,
+  "lat": 47.4710398,
+  "lon": 19.2612837
+},
+{
+  "type": "node",
+  "id": 14020718126,
+  "lat": 47.4721779,
+  "lon": 19.2624499
 },
 {
   "type": "node",
@@ -492433,6 +493393,12 @@
   "id": 13256090131,
   "lat": 47.4793333,
   "lon": 19.2577927
+},
+{
+  "type": "node",
+  "id": 14020718131,
+  "lat": 47.4807291,
+  "lon": 19.2579497
 },
 {
   "type": "node",
